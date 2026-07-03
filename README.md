@@ -1,2 +1,20 @@
-# Decision-Analysis-Tool
-Executable application and example data files for a decision analysis tool developed as part of a diploma thesis
+# Decision Analysis Tool
+
+Το **Decision Analysis Tool** είναι μία εφαρμογή που αναπτύχθηκε στο πλαίσιο διπλωματικής εργασίας και αφορά την ανάλυση προβλημάτων αποφάσεων.
+
+Η εφαρμογή υποστηρίζει:
+
+- ανάλυση αποφάσεων χωρίς πειραματισμό,
+- ανάλυση αποφάσεων με πειραματισμό,
+- υπολογισμό βασικών μεγεθών όπως EMV, EVwPI και EVPI,
+- ανάλυση χρησιμότητας και στάσης απέναντι στον κίνδυνο,
+- φόρτωση ενδεικτικών παραδειγμάτων μέσω αρχείων JSON.
+
+## Περιεχόμενα αρχείου λήψης
+
+Το αρχείο 'DecisionAnalysisTool_v1.0.zip' περιλαμβάνει:
+
+Decision Analysis Tool v1.0.exe
+WindInvest Project.json
+Advanced WindInvest Project.json
+README.txt
