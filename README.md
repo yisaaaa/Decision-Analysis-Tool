@@ -14,7 +14,7 @@
 
 Το αρχείο 'DecisionAnalysisTool_v1.0.zip' περιλαμβάνει:
 
-Decision Analysis Tool v1.0.exe
-WindInvest Project.json
-Advanced WindInvest Project.json
-README.txt
+'Decision Analysis Tool v1.0.exe'
+'WindInvest Project.json'
+'Advanced WindInvest Project.json'
+'README.txt'
